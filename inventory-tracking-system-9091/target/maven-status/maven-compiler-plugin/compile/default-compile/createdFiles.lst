@@ -1,0 +1,9 @@
+com\example\inventory\repository\SupplierRepository.class
+com\example\inventory\controller\SupplierController.class
+com\example\inventory\entity\Product.class
+com\example\inventory\controller\ProductController.class
+com\example\inventory\repository\ProductRepository.class
+com\example\inventory\service\SupplierService.class
+com\example\inventory\InventoryTrackingSystemApplication.class
+com\example\inventory\entity\Supplier.class
+com\example\inventory\service\ProductService.class
